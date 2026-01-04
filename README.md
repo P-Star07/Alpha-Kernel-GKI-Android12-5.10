@@ -1,0 +1,1 @@
+# Alpha-Kernel-GKI-Android12-5.10
